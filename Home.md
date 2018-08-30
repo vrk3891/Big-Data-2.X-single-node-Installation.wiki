@@ -1,0 +1,16 @@
+hadoop
+sqoop
+
+hive
+flume - http://flume.praveendeshmane.co.in/flume/flume-1-6-0-installation-on-ubuntu-14-04.jsp
+kaffa - http://kafka.praveendeshmane.co.in/kafka/kafka-2.9.2-0.8.1.1-installation-on-ubuntu-14-04.jsp
+nifi
+spark
+python
+zeeplin
+airflow
+zookeeper
+jenkins
+docker
+github
+jupyter
