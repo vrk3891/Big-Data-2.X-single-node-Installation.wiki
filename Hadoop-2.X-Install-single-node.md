@@ -7,9 +7,10 @@ $sudo apt-get update
 **Install the Java**
 $sudo apt-get install openjdk-8-jdk
 
+**download Hadoop**
+$wget https://archive.apache.org/dist/hadoop/core/hadoop-2.7.3/hadoop-2.7.3.tar.gz
 
-install jave 8
-download hadoop
+untar hadoop
 
 
 hadoop
