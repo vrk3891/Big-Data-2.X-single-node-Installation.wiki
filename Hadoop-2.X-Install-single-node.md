@@ -42,7 +42,7 @@ $ mkdir /home/hadoop/datanode
 
 **Configure below file in home/hadooop/hadoop-2.7.3/etc/hadoop/**
 
-**core-site.xml**
+**core-site.xml**  
 `<configuration>  
 <property>  
 <name>fs.default.name</name>  
