@@ -1,7 +1,12 @@
 Download Ubuntu
 
 version 16.04.5
-link - http://releases.ubuntu.com/16.04/
+link - http://releases.ubuntu.com/16.04/ubuntu-16.04.5-desktop-amd64.iso
+
+update ubuntu in terminal
+
+install jave 8
+download hadoop
 
 
 hadoop
