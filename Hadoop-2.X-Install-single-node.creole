@@ -2,6 +2,17 @@
 
 link - http://releases.ubuntu.com/16.04/ubuntu-16.04.5-desktop-amd64.iso
 
+**Check SSH **
+
+$ssh localhost
+
+ssh: connect to host localhost port 22: Connection refused
+
+if you get this error then run below command
+
+$ sudo apt install ssh
+
+
 **Update the OS packages and their dependencies**  
 
 $sudo apt-get update
@@ -9,14 +20,6 @@ $sudo apt-get update
 **Install the Java**  
 
 $sudo apt-get install openjdk-8-jdk
-
-**check ssh**
-$ssh localhost
-
-if not display running status run below script
-
- sudo apt-get remove --purge openssh-server
- sudo apt-get install openssh-server
 
 **Generate the SSH keys**
 
@@ -161,6 +164,7 @@ $ cd /home/hadoop/hadoop-2.7.3/sbin/
 $ ./start-all.sh
 
 **perforn jps**
+
 
 
 
