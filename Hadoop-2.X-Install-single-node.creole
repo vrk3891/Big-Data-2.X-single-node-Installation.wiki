@@ -168,6 +168,25 @@ $ ./start-all.sh
 https://user-images.githubusercontent.com/36608786/44950810-90cd0100-ae49-11e8-9121-155f36db3b0c.png
 
 
+**Perform the Health Check**
+
+a) Check the NameNode status:
+http://localhost:50070/dfshealth.jsp
+
+b) JobHistory status:
+http://localhost:19888/jobhistory.jsp
+
+c) Check the JobTracker status:
+http://localhost:50030/dfshealth.jsp
+
+
+**Stop all the daemons**
+
+$cd /home/hadoop/hadoop-2.7.3/sbin/
+
+$./stop-all.sh
+
+
 
 sqoop
 
