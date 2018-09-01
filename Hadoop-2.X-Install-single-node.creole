@@ -165,7 +165,7 @@ $ ./start-all.sh
 
 **perforn jps**
 
-
+https://user-images.githubusercontent.com/36608786/44950810-90cd0100-ae49-11e8-9121-155f36db3b0c.png
 
 
 
