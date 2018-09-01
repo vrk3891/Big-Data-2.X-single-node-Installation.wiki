@@ -10,6 +10,14 @@ $sudo apt-get update
 
 $sudo apt-get install openjdk-8-jdk
 
+**check ssh**
+$ssh localhost
+
+if not display running status run below script
+
+ sudo apt-get remove --purge openssh-server
+ sudo apt-get install openssh-server
+
 **Generate the SSH keys**
 
 $ssh-keygen
