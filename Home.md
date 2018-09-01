@@ -1,1 +1,1 @@
-Install hadoop single node and multi node
+Install hadoop single node
