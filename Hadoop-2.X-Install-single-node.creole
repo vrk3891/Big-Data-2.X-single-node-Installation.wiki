@@ -10,6 +10,14 @@ $sudo apt-get update
 
 $sudo apt-get install openjdk-8-jdk
 
+**Generate the SSH keys**
+
+$ssh-keygen
+
+**copy SSH keys**
+
+$scp /home/hadoop/.ssh/id_rsa.pub hadoop@localhost:/home/hadoop/.ssh/authorized_keys
+
 **download Hadoop**  
 
 $wget https://archive.apache.org/dist/hadoop/core/hadoop-2.7.3/hadoop-2.7.3.tar.gz
@@ -131,6 +139,22 @@ mapreduce.shuffle.class</name>
 **run source bashrc command**
 
 $source .bashrc
+
+**Format namenode for 1st time only**
+
+cd /home/hadoop/hadoop-2.7.3/
+
+$bin/hadoop namenode –format
+
+**start all the daemons**
+
+$ cd /home/hadoop/hadoop-2.7.3/sbin/
+
+$ ./start-all.sh
+
+**perforn jps**
+
+
 
 
 sqoop
