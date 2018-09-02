@@ -1,0 +1,47 @@
+**Download Sqoop 1.4.6 **
+
+link - https://archive.apache.org/dist/sqoop/1.4.6/sqoop-1.4.6.bin__hadoop-2.0.4-alpha.tar.gz
+
+$ wget https://archive.apache.org/dist/sqoop/1.4.6/sqoop-1.4.6.bin__hadoop-2.0.4-alpha.tar.gz
+
+**Untar file **
+
+$ tar -xvf sqoop-1.4.6.bin__hadoop-2.0.4-alpha.tar.gz
+
+**Creating sqoop directory**
+
+$ sudo mkdir /usr/lib/sqoop
+
+**Change the ownership and permissions of the directory /usr/lib/sqoop**
+
+example - $ sudo chown -R hduser /usr/lib/sqoop
+
+$ sudo chown -R hadoop /usr/lib/sqoop
+$ sudo chmod -R 755 /usr/lib/sqoop
+
+**move sqoop file to under /usr/lib/sqoop folder**
+
+$ mv sqoop-1.4.6.bin__hadoop-2.0.4-alpha/* /usr/lib/sqoop
+
+**Update bashrc file**
+
+export SQOOP_HOME=/usr/lib/sqoop
+
+export PATH=$PATH:$SQOOP_HOME/bin
+
+**run source bashrc**
+
+$source .bashrc
+
+rename file under /usr/lib/sqoop/conf/sqoop-env-template.sh to sqoop-env.sh
+
+**add below command in sqoop-env.sh file**
+
+export HADOOP_MAPRED_HOME=$HOME/hadoop-2.7.3
+
+export HADOOP_COMMON_HOME=$HOME/hadoop-2.7.3
+
+**Verify Installation**
+
+$ sqoop-version
+
