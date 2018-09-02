@@ -12,9 +12,9 @@ $ sudo chmod -R 755 /usr/lib/nifi
 
 Download nifi
 
-$wget https://www.apache.org/dyn/closer.lua?path=/nifi/1.7.1/nifi-1.7.1-bin.tar.gz
+$wget http://www.mirrorservice.org/sites/ftp.apache.org/nifi/1.7.1/nifi-1.7.1-bin.tar.gz
 
-$tar xvzf nifi-1.7.1-bin.tar.gz
+$tar xzvf nifi-1.7.1-bin.tar.gz
 
 move file to folder
 
