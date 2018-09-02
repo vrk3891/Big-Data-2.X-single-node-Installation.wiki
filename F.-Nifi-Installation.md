@@ -18,4 +18,4 @@ $tar xzvf nifi-1.7.1-bin.tar.gz
 
 move file to folder
 
-$ mv nifi-1.7.1-bin.tar.gz/* /usr/lib/nifi/
+$ mv nifi-1.7.1/* /usr/lib/nifi/
