@@ -42,3 +42,52 @@ airflow initdb
 airflow webserver -p 8081
 
 open browser and go to localhost:8081 to view and use UI
+
+**3) Zeppelin installation**
+
+**create folder**
+
+$ sudo mkdir /usr/lib/Zeppelin
+
+**provide access to folder**
+
+$ sudo chown -R hadoop /usr/lib/Zeppelin
+
+$ sudo chmod -R 755 /usr/lib/Zeppelin
+
+**download zeppelin**
+
+link - http://archive.apache.org/dist/zeppelin/zeppelin-0.7.3/zeppelin-0.7.3-bin-all.tgz
+
+$wget http://archive.apache.org/dist/zeppelin/zeppelin-0.7.3/zeppelin-0.7.3-bin-all.tgz
+
+**Untar file**
+
+$tar xzvf zeppelin-0.7.3-bin-all.tg
+
+**move file to under spark folder**
+
+$ mv zeppelin-0.7.3-bin-all/* /usr/lib/zeppelin/
+
+change port number from 8080 to 8090 if you use 8080 for other services
+
+edit zeppelin-site.xml and replace 8080 to 8090
+
+**start zeppelin**
+
+$ cd /usr/lib/zeppelin/
+
+$ bin/zeppelin-daemon.sh start
+
+**check web ui**
+
+http://localhost:8090
+
+**stop zepplein**
+
+$ cd /usr/lib/zeppelin/
+
+$ bin/zeppelin-daemon.sh stop
+
+
+
