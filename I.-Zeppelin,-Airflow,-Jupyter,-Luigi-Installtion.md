@@ -55,6 +55,10 @@ $ sudo chown -R hadoop /usr/lib/Zeppelin
 
 $ sudo chmod -R 755 /usr/lib/Zeppelin
 
+**check supported interpreter**
+
+https://zeppelin.apache.org/supported_interpreters.html
+
 **download zeppelin**
 
 link - http://archive.apache.org/dist/zeppelin/zeppelin-0.7.3/zeppelin-0.7.3-bin-all.tgz
