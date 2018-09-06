@@ -48,6 +48,8 @@ $pyspark
 
 press ctrl+D
 
+**Web UI**
 
+http://localhost:4040
 
 
