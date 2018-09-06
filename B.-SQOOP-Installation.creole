@@ -17,6 +17,7 @@ $ sudo mkdir /usr/lib/sqoop
 example - $ sudo chown -R hduser /usr/lib/sqoop
 
 $ sudo chown -R hadoop /usr/lib/sqoop
+
 $ sudo chmod -R 755 /usr/lib/sqoop
 
 **move sqoop file to under /usr/lib/sqoop folder**
