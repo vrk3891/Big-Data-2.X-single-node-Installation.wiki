@@ -95,6 +95,7 @@ Rename zeppelin-env.sh.template to zeppelin-env.sh in usr/lib/zeppelin/conf/
 **add below line in zeppelin-env.sh file**
 
 export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
+
 export SPARK_HOME=/usr/lib/spark
 
 **stop zepplein**
