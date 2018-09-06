@@ -105,4 +105,18 @@ $ cd /usr/lib/zeppelin/
 $ bin/zeppelin-daemon.sh stop
 
 
+Luigi Install
+
+just install module from python
+
+$ pip install luigi
+
+To run the server as a daemon run
+
+$ luigid
+
+check web UI.
+
+http://localhost:8082/
+
 
