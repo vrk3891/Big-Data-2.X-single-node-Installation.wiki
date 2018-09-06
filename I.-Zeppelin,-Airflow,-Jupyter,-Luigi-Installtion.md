@@ -61,17 +61,17 @@ https://zeppelin.apache.org/supported_interpreters.html
 
 **download zeppelin**
 
-link - http://archive.apache.org/dist/zeppelin/zeppelin-0.7.3/zeppelin-0.7.3-bin-all.tgz
+link - http://mirror.ox.ac.uk/sites/rsync.apache.org/zeppelin/zeppelin-0.8.0/zeppelin-0.8.0-bin-all.tgz
 
-$wget http://archive.apache.org/dist/zeppelin/zeppelin-0.7.3/zeppelin-0.7.3-bin-all.tgz
+$wget http://mirror.ox.ac.uk/sites/rsync.apache.org/zeppelin/zeppelin-0.8.0/zeppelin-0.8.0-bin-all.tgz
 
 **Untar file**
 
-$tar xzvf zeppelin-0.7.3-bin-all.tg
+$tar xzvf zeppelin-0.8.0-bin-all.tgz
 
 **move file to under spark folder**
 
-$ mv zeppelin-0.7.3-bin-all/* /usr/lib/zeppelin/
+$ mv zeppelin-0.8.0-bin-al/* /usr/lib/zeppelin/
 
 change port number from 8080 to 8090 if you use 8080 for other services
 
@@ -86,6 +86,16 @@ $ bin/zeppelin-daemon.sh start
 **check web ui**
 
 http://localhost:8090
+
+
+**Add Spark connection in zeppelin**
+
+Rename zeppelin-env.sh.template to zeppelin-env.sh in usr/lib/zeppelin/conf/
+
+**add below line in zeppelin-env.sh file**
+
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
+export SPARK_HOME=/usr/lib/spark
 
 **stop zepplein**
 
