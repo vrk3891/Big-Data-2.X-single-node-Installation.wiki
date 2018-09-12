@@ -46,3 +46,16 @@ export HADOOP_COMMON_HOME=$HOME/hadoop-2.7.3
 
 $ sqoop-version
 
+**mysql connector**
+
+$sudo apt-get install mysql-server
+
+download my sql coonector from https://dev.mysql.com/downloads/connector/j/
+
+move this file under /usr/lib/sqoop/lib/
+
+$sudo service mysql start
+
+$mysql -u root -p
+
+
